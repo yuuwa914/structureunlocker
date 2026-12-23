@@ -1,0 +1,9 @@
+{
+  "type": "preload-native",
+  "name": "StructureSizeUnlock",
+  "author": "yuuwa914",
+  "description": "Raises the structure block size limit from 64 to 999 (X/Y/Z). Minecraft Bedrock 1.26.60.4 / 1.26.62.01 / 1.26.70.03 / 1.26.71.01; leaves the game untouched on other builds.",
+  "version": "1.0.0",
+  "entry": "libStructureSizeUnlock.so",
+  "minecraft_versions": []
+}
